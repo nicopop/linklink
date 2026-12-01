@@ -313,3 +313,7 @@ def after_load_option_file(option_table: dict) -> dict:
 # for more info check https://github.com/ArchipelagoMW/Archipelago/blob/main/docs/world%20api.md#webworld-class
 def after_load_meta_file(meta_table: dict) -> dict:
     return meta_table
+
+
+def after_load_progressive_item_file(progressive_item_table: list) -> list:
+    return progressive_item_table
